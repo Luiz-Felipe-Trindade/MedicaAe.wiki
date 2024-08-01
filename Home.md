@@ -2,7 +2,7 @@
 
 # MedicAê
 
-Roteiro para a especificação dos requesitos do sistema MedicAê.
+Roteiro para a especificação dos requisitos do sistema MedicAê.
 
 <br>
 <br>
